@@ -1,4 +1,5 @@
 # zwooshii claude aura
+# does house webhook which reports to a private discord server about potential errors to fix problems with the code and how long the script was running does not log UIDs or users or any hardware related things
 
 A Drawing-API menu library for the **Matcha LuaVM** (Roblox). Sidebar pages, boxes, switches, sliders, dropdowns,
 keybinds, color pickers, toasts, themes, search, config saving, tooltips and more. It uses no Matcha menu API
